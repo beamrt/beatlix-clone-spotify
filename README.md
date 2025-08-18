@@ -28,5 +28,4 @@ O objetivo foi treinar a construção de layouts modernos utilizando HTML, CSS p
 <img width='50px' height='50px' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" />    
 </div>
 
-<h4>Visite aqui: </h4>
-<a href="https://beamrt.github.io/beatlix-clone-spotify/"></a>
+<a href="https://beamrt.github.io/beatlix-clone-spotify/">Visite aqui</a>
