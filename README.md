@@ -19,9 +19,14 @@ O objetivo foi treinar a construção de layouts modernos utilizando HTML, CSS p
   </ul>
   
 </nav>
+
 🛠️ Tecnologias utilizadas
+
 <div>
 <img width='50px' height='50px' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original-wordmark.svg" />
 <img width='50px' height='50px' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>    
 <img width='50px' height='50px' src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original-wordmark.svg" />    
 </div>
+
+<h4>Visite aqui: </h4>
+<a href="https://beamrt.github.io/beatlix-clone-spotify/"></a>
